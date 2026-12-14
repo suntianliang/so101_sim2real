@@ -1,0 +1,96 @@
+{
+  "success_rate": 100.0,
+  "n": 10,
+  "results": [
+    {
+      "episode": 0,
+      "seed": 10000,
+      "kind": "snack",
+      "task": "pick up the snack and place it in the box",
+      "success": true,
+      "steps": 142,
+      "max_lift_m": 0.1862
+    },
+    {
+      "episode": 1,
+      "seed": 10001,
+      "kind": "snack",
+      "task": "pick up the snack and place it in the box",
+      "success": true,
+      "steps": 149,
+      "max_lift_m": 0.1859
+    },
+    {
+      "episode": 2,
+      "seed": 10002,
+      "kind": "snack",
+      "task": "pick up the snack and place it in the box",
+      "success": true,
+      "steps": 148,
+      "max_lift_m": 0.1854
+    },
+    {
+      "episode": 3,
+      "seed": 10003,
+      "kind": "snack",
+      "task": "pick up the snack and place it in the box",
+      "success": true,
+      "steps": 152,
+      "max_lift_m": 0.1803
+    },
+    {
+      "episode": 4,
+      "seed": 10004,
+      "kind": "snack",
+      "task": "pick up the snack and place it in the box",
+      "success": true,
+      "steps": 160,
+      "max_lift_m": 0.1789
+    },
+    {
+      "episode": 5,
+      "seed": 10005,
+      "kind": "snack",
+      "task": "pick up the snack and place it in the box",
+      "success": true,
+      "steps": 159,
+      "max_lift_m": 0.182
+    },
+    {
+      "episode": 6,
+      "seed": 10006,
+      "kind": "snack",
+      "task": "pick up the snack and place it in the box",
+      "success": true,
+      "steps": 148,
+      "max_lift_m": 0.181
+    },
+    {
+      "episode": 7,
+      "seed": 10007,
+      "kind": "snack",
+      "task": "pick up the snack and place it in the box",
+      "success": true,
+      "steps": 149,
+      "max_lift_m": 0.183
+    },
+    {
+      "episode": 8,
+      "seed": 10008,
+      "kind": "snack",
+      "task": "pick up the snack and place it in the box",
+      "success": true,
+      "steps": 143,
+      "max_lift_m": 0.1838
+    },
+    {
+      "episode": 9,
+      "seed": 10009,
+      "kind": "snack",
+      "task": "pick up the snack and place it in the box",
+      "success": true,
+      "steps": 147,
+      "max_lift_m": 0.1828
+    }
+  ]
+}

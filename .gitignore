@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*$py.class
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.onnx
+*.mlx
+MUJOCO_LOG.TXT
+
+# Large downloaded/trained model weights & datasets
+pretrained/
+output/
+outputs/residual_sac_*/
+models/
+data/*
+!data/.gitkeep
+
+# Temporary live camera check frames
+calib/live_check*/
